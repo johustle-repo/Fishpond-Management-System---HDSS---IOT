@@ -1,0 +1,37 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "fishpond-mgmt-db",
+          "appId": "1:1072623597173:android:b15c9475e6c1bca69e6a3c",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "fishpond-mgmt-db",
+          "configurations": {
+            "android": "1:1072623597173:android:b15c9475e6c1bca69e6a3c",
+            "web": "1:1072623597173:web:45f1a436e8b9c4c19e6a3c",
+            "windows": "1:1072623597173:web:36707d0e2752aa379e6a3c"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

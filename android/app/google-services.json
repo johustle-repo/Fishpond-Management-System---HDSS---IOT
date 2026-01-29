@@ -1,0 +1,106 @@
+{
+  "project_info": {
+    "project_number": "1072623597173",
+    "firebase_url": "https://fishpond-mgmt-db-default-rtdb.firebaseio.com",
+    "project_id": "fishpond-mgmt-db",
+    "storage_bucket": "fishpond-mgmt-db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1072623597173:android:eba00618a6c22bd09e6a3c",
+        "android_client_info": {
+          "package_name": "com.example.fishpond_mgmt_apk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCM9bpFRrHcXWQ1PIt1jxag2veBMrmEgMk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1072623597173:android:df0d7f2c5f02bdf79e6a3c",
+        "android_client_info": {
+          "package_name": "com.example.fishpond_ms_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCM9bpFRrHcXWQ1PIt1jxag2veBMrmEgMk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1072623597173:android:b15c9475e6c1bca69e6a3c",
+        "android_client_info": {
+          "package_name": "com.example.fms_iot_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCM9bpFRrHcXWQ1PIt1jxag2veBMrmEgMk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1072623597173:android:12b4828a7b4bf0b59e6a3c",
+        "android_client_info": {
+          "package_name": "com.example.fms_iot_apk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCM9bpFRrHcXWQ1PIt1jxag2veBMrmEgMk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1072623597173:android:38c660cf1772f2ee9e6a3c",
+        "android_client_info": {
+          "package_name": "com.example.fms_iot_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCM9bpFRrHcXWQ1PIt1jxag2veBMrmEgMk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
